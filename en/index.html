@@ -44,7 +44,7 @@
         <figcaption>Move the playhead to see raw material take shape.</figcaption>
       </figure>
     </section>
-    <section class="servicios banda" id="services">
+    <section class="servicios banda" data-seccion="servicios" id="services">
       <h2>From data source to screen</h2>
       <p>Hire us for a single service or combine several in one project.</p>
       <article class="servicio">
@@ -68,7 +68,7 @@
         <ul><li>Brand and product video</li><li>Social and YouTube content</li><li>AI-generated video</li></ul>
       </article>
     </section>
-    <section class="cruce banda">
+    <section class="cruce banda" data-seccion="datos_y_video">
       <h2>When data and video come together</h2>
       <ul>
         <li><h3>Results on video</h3><p>A quarterly report turned into a short piece anyone can understand.</p></li>
@@ -76,7 +76,7 @@
         <li><h3>Content you can measure</h3><p>Audience data to decide what to produce next and what to stop doing.</p></li>
       </ul>
     </section>
-    <section class="proceso banda" id="process">
+    <section class="proceso banda" data-seccion="proceso" id="process">
       <h2>How we work</h2>
       <ol>
         <li><h3>We understand the problem</h3><p>We review your data, your tools and what you need to achieve. That gives us a clear scope.</p></li>
@@ -87,8 +87,15 @@
   </main>
   <footer class="banda">
     <img src="../assets/logo-quanta-global.png" width="400" height="400" alt="Quanta Global">
-    <p>Data and video consulting</p>
+    <div>
+      <ul>
+        <li><a id="enlace-privacidad" href="privacy/">Privacy notice</a></li>
+        <li><button type="button" id="preferencias-cookies" hidden>Cookie preferences</button></li>
+      </ul>
+      <p>Data and video consulting</p>
+    </div>
   </footer>
   <script src="../linea.js"></script>
+  <script src="../analitica.js"></script>
 </body>
 </html>

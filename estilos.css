@@ -67,6 +67,25 @@ header a:not(.marca):hover{text-decoration:underline;text-underline-offset:5px;t
 footer{display:flex;align-items:flex-end;justify-content:space-between;gap:24px;border-top:1px solid var(--linea);padding-block:28px 36px;color:var(--suave);font-size:15px}
 footer img{width:150px;margin-left:-8px}
 
+footer ul{display:flex;flex-wrap:wrap;gap:4px 24px;justify-content:flex-end}
+footer li a,footer li button{display:inline-block;padding:8px 0;font:inherit;color:inherit;background:none;border:0;text-decoration:underline;text-underline-offset:4px;cursor:pointer}
+footer p{text-align:right}
+
+.aviso{position:fixed;z-index:8;inset:auto 16px 16px;max-width:760px;margin-inline:auto;display:flex;align-items:center;gap:16px 28px;background:#fff;border:1px solid var(--linea);border-radius:10px;box-shadow:0 10px 36px #0a24633d;padding:18px 22px;font-size:16px}
+.aviso p{flex:1}
+.aviso div{display:flex;gap:10px}
+.aviso button{font:600 16px Archivo,"Helvetica Neue",Arial,sans-serif;min-height:44px;padding:10px 20px;border-radius:6px;border:0;background:var(--azul);color:#fff;cursor:pointer}
+.aviso button:hover{background:var(--teal)}
+[hidden]{display:none!important}
+
+.texto{padding-block:clamp(32px,5vw,64px) clamp(56px,8vw,96px)}
+.texto>*{max-width:68ch}
+.texto h1{font-size:clamp(32px,4vw,52px);margin-bottom:14px}
+.texto h2{font-size:clamp(21px,2vw,26px);margin:36px 0 10px}
+.texto p+p{margin-top:12px}
+.texto li{margin-top:8px;padding-left:20px;position:relative}
+.texto li::before{content:"";position:absolute;left:0;top:10px;width:8px;height:8px;border-radius:50%;background:var(--teal)}
+
 @media(max-width:860px){
  .hero,.servicio,.cruce ul{grid-template-columns:1fr}
  .regla,.mesa figcaption{margin-left:0}
@@ -81,6 +100,11 @@ footer img{width:150px;margin-left:-8px}
  .proceso li:first-child::before{box-shadow:0 -8px 0 #fff}
 }
 @media(max-width:640px){
+ .aviso{flex-direction:column;align-items:stretch}
+ .aviso button{flex:1}
+ footer{flex-direction:column;align-items:flex-start}
+ footer ul{justify-content:flex-start}
+ footer p{text-align:left}
  header{gap:18px}
  header .seccion{display:none}
  .marca img:first-child{height:42px}.marca img:last-child{height:32px}

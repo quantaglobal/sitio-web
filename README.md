@@ -14,6 +14,8 @@ Abre http://localhost:8080.
 
 - `estilos.css`: estilos compartidos. Los colores de marca están en `:root`.
 - `linea.js`: línea de tiempo interactiva de la portada.
+- `analitica.js`: aviso de cookies y Google Analytics, mediante Google Tag Manager. No carga nada de Google sin consentimiento.
+- `privacidad/` y `en/privacy/`: aviso de privacidad. Actualízalo si cambia lo que se mide.
 - `assets/`: logotipo, recortes para la cabecera y tipografía Archivo (licencia OFL).
 
 Los textos están en cada HTML: si cambias uno, actualiza también el otro idioma.
@@ -23,4 +25,3 @@ Los textos están en cada HTML: si cambias uno, actualiza también el otro idiom
 - Formulario y datos de contacto
 - Casos o proyectos
 - Logotipo en SVG
-- Publicación en quantaglobal.lat
